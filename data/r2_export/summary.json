@@ -5,7 +5,7 @@
   "meteorological_source": "NOAA/GFS0P25",
   "forecast_valid_time": "2026-12-16 14:00-18:59 Local Chile",
   "methodology_version": "BRHR-2026.1-CANONICAL",
-  "generated_at": "2026-12-16T04:54:54.545734+00:00",
+  "generated_at": "2026-12-16T20:07:07.603411+00:00",
   "total_communes": 346,
   "red_communes_count": 0,
   "yellow_communes_count": 0,
